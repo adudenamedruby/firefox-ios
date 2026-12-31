@@ -2,7 +2,7 @@
 "DefaultBrowserPopup.ButtonTitle.v114" = "Přejít do nastavení";
 
 /* The footer label on the Default Browser Popup, which is below all the instructions asking the users if their browser is the default browser. %@ is the app name (e.g. Firefox). If it is then close this message and tap skip. The *text inside asterisks* denotes part of the string to bold, please leave the text inside the '*' so that it is bolded correctly. */
-"DefaultBrowserPopup.DescriptionFooter.v124" = "*je už %@ vašim předvoleným prohlížečem?*Zavřete tuto zprávu a klepněte na Přeskočit.";
+"DefaultBrowserPopup.DescriptionFooter.v124" = "*Je už %@ vaším předvoleným prohlížečem?* Zavřete tuto zprávu a klepněte na Přeskočit.";
 
 /* The first label on the Default Browser Popup, which is a card with instructions telling the user how to set Firefox as their default browser. The *text inside asterisks* denotes part of the string to bold, please leave the text inside the '*' so that it is bolded correctly. */
 "DefaultBrowserPopup.FirstLabel.v114" = "1. Přejděte do *Nastavení*";
@@ -47,7 +47,7 @@
 "Onboarding.Customization.Theme.System.Action.v123" = "Podle systému";
 
 /* String used to describe the title of the theme customization onboarding page in our Onboarding screens. */
-"Onboarding.Customization.Theme.Title.v123" = "Vyberte si motiv";
+"Onboarding.Customization.Theme.Title.v123" = "Vyberte si motiv vzhledu";
 
 /* String used to describe the title of the theme customization onboarding page in our Onboarding screens. */
 "Onboarding.Customization.Theme.Title.v143" = "Vyberte si vzhled";
@@ -227,7 +227,7 @@
 "Onboarding.Modern.Customization.Toolbar.Title.v145" = "Vyberte si adresní řádek";
 
 /* On the toolbar customization onboarding card, the string used to describe the option to set the toolbar at the top of the screen. */
-"Onboarding.Modern.Customization.Toolbar.Top.Action.v140" = "Nahoru";
+"Onboarding.Modern.Customization.Toolbar.Top.Action.v140" = "Nahoře";
 
 /* Action to set the toolbar to the top. */
 "Onboarding.Modern.Customization.Toolbar.Top.Action.v145" = "Nahoře";
@@ -296,7 +296,7 @@
 "Onboarding.Modern.TermsOfService.PrivacyPreferences.LearnMore.v140" = "Zjistit více";
 
 /* Description for the send crash reports switch option in Manage Privacy Preferences screen, where user can choose from the option to send data to Firefox or not. %@ is for the Learn more button link, to open a link where user can find more information about this send crash reports option. */
-"Onboarding.Modern.TermsOfService.PrivacyPreferences.SendCrashReportsDescription.v140" = "Hlášení o selhání nám umožňují diagnostikovat a opravit problémy s prohlížečem. %@";
+"Onboarding.Modern.TermsOfService.PrivacyPreferences.SendCrashReportsDescription.v140" = "Hlášení o pádech nám umožňují diagnostikovat a opravit problémy s prohlížečem. %@";
 
 /* Title for the send crash reports switch option in Manage Privacy Preferences screen, where user can choose from the option to send data to Firefox or not. */
 "Onboarding.Modern.TermsOfService.PrivacyPreferences.SendCrashReportsTitle.v140" = "Automaticky odesílat hlášení o pádech";

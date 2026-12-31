@@ -2,7 +2,7 @@
 "DefaultBrowserPopup.ButtonTitle.v114" = "Ayarlar’a gidin";
 
 /* The footer label on the Default Browser Popup, which is below all the instructions asking the users if their browser is the default browser. %@ is the app name (e.g. Firefox). If it is then close this message and tap skip. The *text inside asterisks* denotes part of the string to bold, please leave the text inside the '*' so that it is bolded correctly. */
-"DefaultBrowserPopup.DescriptionFooter.v124" = "*%@ zaten saptanmış tarayıcınız mı?* Bu iletiyi kapatıp Atla’ya dokun.";
+"DefaultBrowserPopup.DescriptionFooter.v124" = "*%@ zaten saptanmış tarayıcınız mı?* Bu iletiyi kapatıp Atla’ya dokunun.";
 
 /* The first label on the Default Browser Popup, which is a card with instructions telling the user how to set Firefox as their default browser. The *text inside asterisks* denotes part of the string to bold, please leave the text inside the '*' so that it is bolded correctly. */
 "DefaultBrowserPopup.FirstLabel.v114" = "1. *Ayarlar*’a gidin";
@@ -77,7 +77,7 @@
 "Onboarding.IntroDescriptionPart2.v114" = "Kendimizi herkes için daha iyi bir internet inşa etmeye adadık.";
 
 /* Describes an action on some of the Onboarding screen, including the wallpaper onboarding screen. This string will be on a button so user can skip that onboarding page. */
-"Onboarding.LaterAction.v115" = "Geç";
+"Onboarding.LaterAction.v115" = "Atla";
 
 /* Option for the automatic theme in the v148 brand refresh onboarding flow. */
 "Onboarding.Modern.BrandRefresh.Customization.Theme.Automatic.v148" = "Otomatik";
@@ -362,7 +362,7 @@
 "Onboarding.Notification.Description.v120" = "Sekmelerinizi cihazlarınız arasında güvenli bir şekilde gönderin ve %@’un diğer gizlilik özelliklerini keşfedin.";
 
 /* String used to describe the option to skip the notification permission in Firefox Onboarding screens. */
-"Onboarding.Notification.Skip.Action.v115" = "Geç";
+"Onboarding.Notification.Skip.Action.v115" = "Atla";
 
 /* String used to describe the title of the notification onboarding page in our Onboarding screens. %@ is the app name (e.g. Firefox). */
 "Onboarding.Notification.Title.v120" = "Bildirimler %@ ile daha güvende kalmanızı sağlar";

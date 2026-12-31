@@ -206,7 +206,7 @@
 "Settings.Search.PrivateSession.Description.v125" = "Показывать предложения от поисковых систем в приватных сеансах";
 
 /* Label for toggle. Explains that in private browsing mode, the search suggestions which appears at the top of the search bar, can be toggled on or off. Located in `Suggestions from Search Engines` and `Address Bar - Firefox Suggest` sections in the Search page in the Settings menu. */
-"Settings.Search.PrivateSession.Setting.v124" = "Показывать в приватных окнах";
+"Settings.Search.PrivateSession.Setting.v124" = "Показывать в приватных сеансах";
 
 /* Label for the `show search suggestions` setting, in the Search Settings page. */
 "Settings.Search.ShowSuggestions.v121" = "Показывать поисковые предложения";
