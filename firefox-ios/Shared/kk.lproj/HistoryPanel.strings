@@ -2,7 +2,7 @@
 "Delete" = "Өшіру";
 
 /* Destructive action button on the “Clear browsing history“ action sheet used to clear all browsing history */
-"LibraryPanel.History.AllTimeOption.v138" = "Барлық уақытта";
+"LibraryPanel.History.AllTimeOption.v138" = "Бүкіл кезең";
 
 /* Destructive action button on the “Clear browsing history“ action sheet used to clear browsing history for the last 4 weeks */
 "LibraryPanel.History.LastFourWeeksOption.v138" = "Соңғы 4 апта";
@@ -17,5 +17,5 @@
 "LibraryPanel.History.LastTwentyFourHoursOption.v138" = "Соңғы 24 сағат";
 
 /* Title of the “Clear browsing history“ action sheet */
-"LibraryPanel.History.Title.v138" = "Тарихты (басқа құрылғылардан синхрондалған тарихты қоса), cookie файлдарын және басқа шолу деректерін өшіреді.";
+"LibraryPanel.History.Title.v138" = "Шолу тарихын (басқа құрылғылардан синхрондалған тарихты қоса), cookie файлдарын және басқа шолу деректерін өшіреді.";
 

@@ -1,23 +1,20 @@
 /* (No Comment) */
-"New Private Tab" = "Жаңа жекелік беті";
+"New Private Tab" = "Жаңа жекелік шолу беті";
 
 /* (No Comment) */
 "New Tab" = "Жаңа бет";
 
-/* Privacy - Camera Usage Description */
-"NSCameraUsageDescription" = "Бұл арқылы фотоларды түсіріп, жүктеуге болады.";
-
 /* Privacy - Face ID Usage Description */
-"NSFaceIDUsageDescription" = "Сақталған парольдер мен төлем әдістеріне қол жеткізу үшін Firefox Face ID қажет етеді.";
+"NSFaceIDUsageDescription" = "Firefox-та сақталған парольдер мен төлем әдістеріне қол жеткізу үшін Face ID қажет.";
 
 /* Privacy - Location When In Use Usage Description */
-"NSLocationWhenInUseUsageDescription" = "Сіз ашатын веб-сайттар сізден орналасуыңызды сұрауы мүмкін.";
+"NSLocationWhenInUseUsageDescription" = "Ашқан веб-сайттарыңыз орналасқан жеріңізді сұрауы мүмкін.";
 
 /* Privacy - Microphone Usage Description */
-"NSMicrophoneUsageDescription" = "Бұл арқылы видеоларды түсіріп, жүктеуге болады.";
+"NSMicrophoneUsageDescription" = "Firefox дыбысты жазу және жүктеп салу үшін микрофонды пайдаланады.";
 
 /* Privacy - Photo Library Additions Usage Description */
-"NSPhotoLibraryAddUsageDescription" = "Бұл көмегімен фотоларды сақтауға болады.";
+"NSPhotoLibraryAddUsageDescription" = "Осылай фотоларды сақтауға болады.";
 
 /* (No Comment) */
 "Scan QR Code" = "QR кодын сканерлеу";
